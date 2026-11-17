@@ -1,6 +1,6 @@
 EklipseLib requires a very specific structre to be used for the files, even though files outside this structure can be perfectly loaded using the built-in functions, it is heavily recommended not to do this since both the `TextureAtlas` and `UIPage` have some code in their Read/Write functions that assumes the structure is being used.
 ***
-## How do organize your files?
+## How to organize your files?
 ### The recommended structure
 The best way to organize your files for you to find no troubles or errors is using different folders for each thing. <br>
 In the folder where the csproj is, add an `Assets` folder, this folder will contain all data needed by the scripts, each in a different subfolder:
